@@ -115,21 +115,9 @@ body:has(.hint-dialog[open]) { overflow: hidden; }
 .letter-heading .motto { display: inline-block; border-bottom: 1px solid #000; padding-bottom: 8px; }
 .letter-subtitle { text-align: center; margin: 0 0 40px; font-style: italic; }
 .truth p { margin-top: 0; }
-.truth h2 { margin: 28px 0 10px; font-size: 23px; }
-.recipient { margin-bottom: 24px; }
-.personal-details { margin: 24px 0; }
-.personal-details p { margin-bottom: 5px; }
-[contenteditable] { border-bottom: 1px dotted #777; }
-[contenteditable]:focus { outline: 2px solid #000; outline-offset: 4px; }
-.itinerary { padding-left: 1.4em; }
-.itinerary li { padding-left: 6px; margin-bottom: 12px; }
-.signature { width: fit-content; margin: 40px 0 70px auto; text-align: center; }
+.signature { width: fit-content; margin: 28px 0 36px auto; text-align: center; }
 .signature p { margin-bottom: 8px; }
-.signature .signature-name { margin-top: 48px; }
-.letter-actions { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 24px; border-top: 1px solid #000; }
-.letter-actions button { border: 1px solid #000; padding: 10px 20px; background: #fff; font-size: 18px; }
-.letter-actions button:first-child { color: #fff; background: #000; }
-.edit-note { margin: 16px 0 0; font-size: 16px; color: #444; }
+.signature .signature-name { margin-top: 24px; }
 
 @keyframes shake { 25%, 75% { transform: translateX(-7px); } 50% { transform: translateX(7px); } }
 @keyframes overlay-appear { from { opacity: 0; } to { opacity: 1; } }
@@ -141,19 +129,8 @@ body:has(.hint-dialog[open]) { overflow: hidden; }
   .hint-content h2 { margin-bottom: 44px; }
   .hint-content p { margin-bottom: 30px; }
   .truth { font-size: 18px; padding-top: 32px; }
-  .truth h2 { font-size: 21px; }
   .letter-heading { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after, .hint-dialog::backdrop { animation: none !important; transition: none !important; }
-}
-@media print {
-  @page { size: A4; margin: 18mm; }
-  .home, .hint-dialog, .letter-actions, .edit-note { display: none !important; }
-  .truth { width: 100%; margin: 0; padding: 0; font-size: 12pt; line-height: 1.45; }
-  .truth h1 { font-size: 24pt; margin-top: 20px; }
-  .truth h2 { font-size: 13pt; }
-  .letter-subtitle { margin-bottom: 24px; }
-  .signature { break-inside: avoid; margin-bottom: 0; }
-  [contenteditable] { border: 0; }
 }
