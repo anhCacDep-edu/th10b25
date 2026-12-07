@@ -28,7 +28,7 @@
     },
     b: {
       title: 'GỢI Ý B',
-      body: '<p>Để tìm được 2 số còn lại, hãy viết chương trình tính tổng của các số nguyên trong xâu sau:</p><p class="cipher">“ 22 x16  2 15    6 3 .   s  05”</p><p class="hint-note">Các phần tử được phân cách bằng khoảng trắng. Chỉ cộng phần tử có toàn bộ kí tự là chữ số.</p>',
+      body: '<p>Để tìm được 2 số còn lại, hãy viết chương trình tính tổng của các số nguyên trong xâu sau:</p><p class="cipher">“ 22 x16  2 15    6 3 .   s  05”</p>',
     },
   };
 
