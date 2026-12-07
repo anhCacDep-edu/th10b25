@@ -36,7 +36,7 @@ Mật khẩu không xuất hiện dạng rõ trong mã nguồn chạy của ứn
 
 Đây là bảo vệ dành cho trò chơi giải đố, **không phải cơ chế bảo mật tuyệt đối**. Mật khẩu bốn chữ số chỉ có 10.000 khả năng nên vẫn có thể bị dò ngoại tuyến. Người dùng kiểm soát trình duyệt và có thể sửa logic bằng DevTools. Nội dung sau khi giải mã cũng đọc được qua Inspect. Muốn bảo đảm quyền truy cập thực sự cần backend kiểm tra mật khẩu, quản lý phiên và chỉ trả nội dung sau khi xác thực; yêu cầu đó vượt phạm vi website thuần tĩnh.
 
-Ảnh trong `ref/` có đáp án trực quan. Nếu công khai website, chỉ đưa `index.html`, `styles.css` và `app.js` lên hosting, tránh công khai cả thư mục tài liệu này. Đây cũng không thay thế cho xác thực phía server.
+Ảnh trong `ref/` có đáp án trực quan. Nếu công khai website, đưa `index.html`, `styles.css`, `app.js` và thư mục minh họa `assets/` lên hosting, tránh công khai cả thư mục tài liệu này. Đây cũng không thay thế cho xác thực phía server.
 
 ## Nội dung gợi ý và đơn
 
