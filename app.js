@@ -4,7 +4,7 @@
   // The encrypted letter is also the password verifier. No plaintext password,
   // password hash, or decrypted letter is shipped in the application source.
   // This raises the cost of inspection; it is not server-side access control.
-  const SEALED_LETTER = {"salt":"jgqquveLsbNj0hdngkRYhQ==","iv":"x2L3/hwwKHR2s5yN","iterations":600000,"ciphertext":"1iQVTw7JSoT55Sd9TfhvwlPhocJj+Xpspt1xctsfTp75tNuLAbzy2wIXOwISNb9BIXFQrgdQ/i+Q/v7YYz4yEvEyvOMKSJjcZZPeiguwmbXLYvWnruDfphnfNZb8IHGBOMtiw8EgDjcwnbjR0EJfziIar464mCDAzYuEo4OqeYfxEEgcL8zDvVYsZdKvz9HN7FvBh1GGUgJftvQYk9VK2wl+vxXWbm0YA8oNbe9GF0RlBqAiBz8iw2ijVWTPSI8dBPCXAIEU8bFhfC/HusU66OtWRA5LNfUIc1f81Me+9B8SwmzwnKunf69H+/YGnptHUWEMD28GCyjeVmMrvkBq5JNKtUxyBq0dH46KcTEvWmd2cJWqkmXULUnMFKIrLWFDUuqOmiZCM8WDZ6KU8HXoUxiKKs4QrTSiG7M+27fqnrxsi5bkORjL3P5OsKo6LI+s/vt6USyMwsVe7Md0ZwRkkJjLz5e+JmGi/sf4zq3NT/B/bv+wPttefJ1Jj9RD8acTmHw/oqpLeZ4w+dBpZGI4dLgHB7m9PlKtRdST1r83gpGxrZkWzUlFBhyl/3lrzM8x6HtVWuAE36B1IuG9UhPw1UZvyWUAquw+VKRfRS8XbQEKU4RfjADrhEbwbdurNvhF4jZojaLD0+v9Y9DBEomG1t+OQwjGKvaxfIbVy4MmzR6WKEWtpADINH+2KzlUhaUxvLa/21/kT4pCHKXuPaOs8CXV+lFBr/oFsRowzmVwresneUvzChVB+JSqbde8wSRqZ058fGmh3MLnOHr7ZYpXsey33czCC/pYycQMDlMcgmIxUR7eSbLB9td1G3bAGahUK9TRuTTnhSH9qjJ9BJMbwpU3yHdKfgFD92WDlek0R5TKzXoH6M99pWV5aMO3+zy+29xPf6fwcgn+4zK7BFn/vdBVdC8qWZu46DvR2dD1bCPBPWKiLFpyy9rAmSxXWx/vI+wUgCzXAklyblBbFGURMLd+fC/PU5mFd6yrZFMUodk7ud9PhSP1uR34BTyMPTBpiUecohg1HEjJhDv3S8NRiRZr2g3FEqfNQYif3H0iGNU3uJzlx4oZfjwFx+CNJAZ+VbIjl2PNJzcySH19TqB6+Lo71jz3reQE0kejsTjl4FiEFKeZe2Txgrn7tmzTBNEpm1/ng7xLP/ix4uN6e2c2yiIxw4FiDjP3zKBp0PXyAxhpUHc9pNsh93yez5QXq/aGBSOW/l0+fj38IB0R9BQANDuHmdHwIryxvV59tVgAzWai5YX5VSgMO9fkg7FS9Pru5aza7E7CIyGDv887MxWPkoExTR/T1sdbevd8a5Dv3/pjukmBO+7LBo+BJoUuHPQO/ygV4D1qw7G3J7E/zLJrisM+Ku/y5xu5rKbhKb2D8BJhIkTwYcTcd24gEfzw0BGN/M7VeEPt8uwZDdTU9JQAZf+8gTbbugsCSNkONSJhe3NT12lihtv+w//Q1jttXvIkm5Ik7RTRUOoy4oUaBck+afPaHbRGIVVrny6b3gcvtJ/rF338W2xsvd6GrJokIDRP7EtXnJrNe+iG7KlQf7eRtANVHraLxmXOo3l4okidoGqI0BBC/MEPLjHo2rKIU0LjUQ9lLZU3HgL7PoB2sFLP5p6WgA=="};
+  const SEALED_LETTER = {"salt":"jgqquveLsbNj0hdngkRYhQ==","iv":"XPZ8acZm4vDfqJ2i","iterations":600000,"ciphertext":"oXwgJFtPOChOke/1amycrK+fRvC5gBxWWdWeWmORG/BP+5dhZi5dMaxuCJrHC2/Qzr2qRUwx/5QkltDMyuvIoqH8Sdfn90DHdBRNjz7yghysPdLJ7/Qg1Gt9mAvAip80WTiuPVIhsBVz/wggmgTR8OXy60rbsvo3DvU/Gcb2Z+4rrEjT9WEIb4AxwlgD+GO6h1zwzYQf2UHJUbujJkYttEdGqMq/Mio3kA8ZUhM1g3lTrlHJN/9Bw3oq/xkKxJziFGJ4b/XD+hfuBOzJ//ZiUfTxBE/7/EMdc2EgDToJ5eQYNA6OcMp7z2Na0wdAeWAhUPpZgSVk/Oz29+LGvGOOQAr8KMZH/8gnVliwILLfdYtqdDS5z4onjNpBdMaEjqp0IPXEwwLDNrbgPYZp60uZX0uTHCBipLiFW3ZrrN0ROm/0yL0Rj7NHCqk9TCIYO2FxZ1ZIW36Q2KoceyDl+GObrV93gVbukA23974k+C9f16G9i67SMdRRkXcYhfrItDTwD6j+0CGnSHln5vVRpIsIVdySiypX4O6a7fB0C6WiZjz1dLt2TJb0U0PfO7bgdauOTtUXUlnQo19MNb0Hv28Gowz3wJk0OOYI4BZEAM+yEOygXnkI0zQXBEVdgKzLmIHuQ2RqZmzwXnd1DDIB3bQJyNCk+hirmMKr7Jwcj1uCLirz7hM+ikN3/LPd78D1z/pBfx8BH6e0esKy1vAwFZ03IC/axKq3l0WUhhQJ6szgYBzqJd/nP7JbHdsZSKPsGnrkU7rk7TeF6vm9Nq11MRxTWNS2QxSJNdJuwDoZ6iAsWiZ9kucZBaaC1om8tz2vk762r1kgT6UELiNlqsImLGsrHuufx5YwwFxYEqfuc+OJ6Aoi5dD+JjGjp9ldEMFWWWkPtfppd/M+1Cy0KWAHxx6HwlHUYNH8IFgCQIHaDXdRo/ylJTzZ4AAtCPs65lzhbl3vrs5Sigs1N5z96jKJVnrJshyQMDtiowY7JAo9Ye4fqJahru1vvSWybVajRoRlSMsq4L8tt6aohYJncyXB3MApMRp55FFqIPtIAHdjVSwYwSnAvldrVR7nygZDyrENII6TKGOw5QjF4FVpHYcj1C5lX3zxWOz8c9cW/b6UKPAXUcR/oYNWOrPP8vnnNYwByhU4fWYQag0pDAOQZA+k2pa6ZONQSvNLRWW78M9MZtOBiocERlfIckBiPwXgYCOzPr1AM4HU6szvAqTGcmf/7ozhQONzyhMiH/mP9GOHJXCDqsAaSI0WUllAS9s3wqLA0bWCm6LSqQpc0gCbbz+dUcvrmGxMUZ1xy7DAFoU0oVpFVIfkgO/Lt75zWkadrUCs9FZNeMhynCvhrHmUuSlzCR6RO+cFcmKNTdusV3wR9vHg1lAoOvTM52qebNW5vcLMkI0RZxP0GYCRIWjeIQov7bPq9fAYxggB0gMw96Cb47cbkkyYS/xRTA6Z22uOygCN03EgK41CeBweaJSeUg+IGmaWJkSnt68LGb37PjdLdvR9uXLdqVcDEl0jrYuKZBsGo3KMlNotfa/CqHK+vnRJdWHB67EmIaQiK4aktb5nOWO0iCFM4+qBMtankfAkiMmels/kkffWAxD7UdWrk+9B9DbwR0XthsXz+ZUvunxzP+92lj5qeN4mQ6fU1rmvLpjnmB8+YXNZ8NkuVD6KZ0ikJGPB2ZAetD+ZMp3Mb6smcmQ="};
   const UNLOCK_DELAY_MS = 3000;
   const HOME_TITLE = 'Mở khóa để tìm ra sự thật';
   const home = document.querySelector('#home');
@@ -18,6 +18,7 @@
   let phase = 'locked';
   let generation = 0;
   let redirectTimer;
+  let countdownTimer;
   let hintTrigger;
 
   const hintContent = {
@@ -58,6 +59,7 @@
   function resetToHome({ focus = false } = {}) {
     generation += 1;
     clearTimeout(redirectTimer);
+    clearInterval(countdownTimer);
     phase = 'locked';
     form.reset();
     form.removeAttribute('aria-busy');
@@ -128,8 +130,17 @@
     lock.classList.add('is-unlocked');
     hints.hidden = true;
     if (dialog.open) dialog.close();
-    status.textContent = 'Đã mở khóa! Sự thật sẽ xuất hiện sau 3 giây…';
-    redirectTimer = setTimeout(() => showTruth(letter, attempt), UNLOCK_DELAY_MS);
+    const deadline = Date.now() + UNLOCK_DELAY_MS;
+    const updateCountdown = () => {
+      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      status.textContent = `Đã mở khóa! Sự thật sẽ xuất hiện sau ${remaining} giây…`;
+      if (remaining === 0) {
+        clearInterval(countdownTimer);
+        showTruth(letter, attempt);
+      }
+    };
+    updateCountdown();
+    countdownTimer = setInterval(updateCountdown, 100);
   }
 
   digits.forEach((input, index) => {

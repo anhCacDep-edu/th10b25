@@ -81,12 +81,14 @@ h1 { margin: 0 auto; font-size: clamp(28px, 4.5vw, 64px); line-height: 1.12; }
 .digit::placeholder { color: #948677; }
 .digit:focus { outline: 2px solid var(--red); outline-offset: -4px; }
 .lock.is-unlocked .lock-shackle { transform: translateX(-11px) rotate(-12deg); }
+.lock.is-unlocked .lock-body { animation: unlock-body .7s cubic-bezier(.2,.8,.2,1) both; }
 .lock.is-invalid { animation: shake .3s ease-in-out; }
 .clue-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .clue-buttons button, .close-hint { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; border: 1px solid #8a7360; color: var(--ink); background: transparent; padding: 10px 15px; font: bold 1rem var(--typewriter); }
 .clue-buttons i { width: 18px; height: 12px; }
 .clue-buttons button:hover, .close-hint:hover { background: #ead9bf; color: var(--red); }
 .status { grid-column: 1 / -1; margin: 14px 0 0; font: 1rem/1.4 Georgia, serif; color: var(--red); }
+.status { font-style: normal; }
 .status:empty { margin: 0; }
 html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
 .hint-dialog {
@@ -138,8 +140,10 @@ html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
 .signature { width: fit-content; margin: 28px 0 36px auto; text-align: center; }
 .signature p { margin-bottom: 8px; }
 .signature .signature-name { margin-top: 24px; }
+.signature-image { display: block; width: clamp(155px, 22vw, 210px); height: auto; margin: 8px auto 0; mix-blend-mode: multiply; }
 
 @keyframes shake { 25%, 75% { transform: translateX(-7px); } 50% { transform: translateX(7px); } }
+@keyframes unlock-body { 35% { transform: translateY(12px) rotate(2deg); } 100% { transform: translateY(0) rotate(0); } }
 @media (max-width: 640px) {
   .truth { font-size: 18px; padding-top: 32px; }
   .letter-heading { font-size: 16px; }
