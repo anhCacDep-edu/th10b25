@@ -83,7 +83,7 @@
     home.hidden = true;
     phase = 'reading';
     history.pushState(null, '', '#TheTruthPage');
-    document.title = 'Đơn xin nghỉ học — Phạm Hữu Lộc';
+    document.title = truth.querySelector('h1').textContent;
     window.scrollTo(0, 0);
     truth.querySelector('h1').focus({ preventScroll: true });
   }
