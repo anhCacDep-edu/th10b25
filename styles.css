@@ -100,20 +100,15 @@ html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
 .hint-dialog {
   opacity: 0;
   transform: translateY(12px);
-  transition: opacity 200ms ease, transform 200ms ease,
-    display 200ms allow-discrete, overlay 200ms allow-discrete;
+  transition: opacity 200ms ease, transform 200ms ease;
 }
 .hint-dialog[open] { opacity: 1; transform: translateY(0); }
+.hint-dialog.is-opening, .hint-dialog.is-closing { opacity: 0; transform: translateY(12px); }
 .hint-dialog::backdrop {
   background: rgb(0 0 0 / 0%);
-  transition: background-color 200ms ease,
-    display 200ms allow-discrete, overlay 200ms allow-discrete;
+  transition: background-color 200ms ease;
 }
 .hint-dialog[open]::backdrop { background: rgb(0 0 0 / 50%); }
-@starting-style {
-  .hint-dialog[open] { opacity: 0; transform: translateY(12px); }
-  .hint-dialog[open]::backdrop { background: rgb(0 0 0 / 0%); }
-}
 .hint-content { padding: clamp(24px, 5vw, 52px); }
 .hint-content h2 { margin: 0 48px 24px 0; border-bottom: 1px solid #b69e84; padding-bottom: 16px; color: var(--red); font: bold clamp(30px, 4vw, 46px)/1.15 Georgia, serif; }
 .hint-content p { margin: 0 0 16px; font: 1.18rem/1.5 Georgia, serif; }

@@ -20,6 +20,7 @@
   let redirectTimer;
   let countdownTimer;
   let hintTrigger;
+  let hintCloseTimer;
 
   const hintContent = {
     a: {
@@ -87,7 +88,16 @@
     history.pushState(null, '', '#TheTruthPage');
     document.title = truth.querySelector('h1').textContent;
     window.scrollTo(0, 0);
-    truth.querySelector('h1').focus({ preventScroll: true });
+  }
+
+  function closeHintWithAnimation() {
+    if (!dialog.open || dialog.classList.contains('is-closing')) return;
+    dialog.classList.add('is-closing');
+    clearTimeout(hintCloseTimer);
+    hintCloseTimer = setTimeout(() => {
+      dialog.close();
+      dialog.classList.remove('is-closing', 'is-opening');
+    }, 220);
   }
 
   async function tryUnlock(event) {
@@ -130,6 +140,19 @@
     lock.classList.add('is-unlocked');
     hints.hidden = true;
     if (dialog.open) dialog.close();
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+      for (const digit of digits) {
+        if (attempt !== generation) return;
+        await digit.animate([
+          { transform: 'translateY(0) scale(1)' },
+          { transform: 'translateY(-18px) scale(1.12)', offset: 0.45 },
+          { transform: 'translateY(0) scale(1)' },
+        ], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' }).finished;
+      }
+    }
+    if (attempt !== generation) return;
+
     const deadline = Date.now() + UNLOCK_DELAY_MS;
     const updateCountdown = () => {
       const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
@@ -194,9 +217,17 @@
     const hint = hintContent[button.dataset.hint];
     document.querySelector('#hint-title').textContent = hint.title;
     document.querySelector('#hint-description').innerHTML = hint.body;
+    clearTimeout(hintCloseTimer);
+    dialog.classList.remove('is-closing');
+    dialog.classList.add('is-opening');
     dialog.showModal();
+    requestAnimationFrame(() => dialog.classList.remove('is-opening'));
   });
-  document.querySelector('#close-hint').addEventListener('click', () => dialog.close());
+  document.querySelector('#close-hint').addEventListener('click', closeHintWithAnimation);
+  dialog.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    closeHintWithAnimation();
+  });
   dialog.addEventListener('close', () => {
     if (!hints.hidden && !home.hidden) hintTrigger?.focus();
   });
