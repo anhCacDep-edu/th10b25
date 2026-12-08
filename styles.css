@@ -30,7 +30,7 @@ h1 { margin: 0 auto; font-size: clamp(28px, 4.5vw, 64px); line-height: 1.12; }
   --ink: #2b231f;
   --red: #982f24;
   --paper: #f7edd9;
-  --typewriter: "Courier New", Courier, monospace;
+  --typewriter: "Times New Roman", Times, serif;
   color: var(--ink);
 }
 .home {
@@ -54,10 +54,10 @@ h1 { margin: 0 auto; font-size: clamp(28px, 4.5vw, 64px); line-height: 1.12; }
 .case-hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 4%; padding: clamp(28px, 5vh, 64px) 0; }
 .case-copy { position: relative; z-index: 1; }
 .ink-stamp { display: inline-block; color: var(--red); border: 2px solid currentColor; padding: 5px 10px 3px; transform: rotate(-6deg); }
-.case-copy h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(48px, 6.2vw, 96px); letter-spacing: -.06em; line-height: 1.06; margin: 23px 0; }
+.case-copy h1 { font-family: "Times New Roman", Times, serif; font-size: clamp(48px, 6.2vw, 96px); letter-spacing: -.06em; line-height: 1.06; margin: 23px 0; }
 .case-copy h1 em { position: relative; color: var(--red); white-space: nowrap; }
 .case-copy h1 em::after { content: ""; position: absolute; bottom: -.05em; left: 0; right: -.04em; height: .065em; border-top: 3px solid; border-radius: 70% 60%; transform: rotate(-3deg); }
-.introduction { margin: 0; max-width: 48ch; font: 1.12rem/1.55 Georgia, serif; }
+.introduction { margin: 0; max-width: 48ch; font: 1.12rem/1.55 "Times New Roman", Times, serif; }
 .evidence { justify-self: center; width: min(100%, 470px, 49vh); transform: rotate(4deg); }
 .evidence img { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
 .evidence { mix-blend-mode: darken; mask-image: linear-gradient(to right, transparent, black 3%, black 97%, transparent), linear-gradient(to bottom, transparent, black 2%, black 98%, transparent); mask-composite: intersect; }
@@ -87,7 +87,7 @@ h1 { margin: 0 auto; font-size: clamp(28px, 4.5vw, 64px); line-height: 1.12; }
 .clue-buttons button, .close-hint { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; border: 1px solid #8a7360; color: var(--ink); background: transparent; padding: 10px 15px; font: bold 1rem var(--typewriter); }
 .clue-buttons i { width: 18px; height: 12px; }
 .clue-buttons button:hover, .close-hint:hover { background: #ead9bf; color: var(--red); }
-.status { grid-column: 1 / -1; margin: 14px 0 0; font: 1rem/1.4 Georgia, serif; color: var(--red); }
+.status { grid-column: 1 / -1; margin: 14px 0 0; font: 1rem/1.4 "Times New Roman", Times, serif; color: var(--red); }
 .status { font-style: normal; }
 .status:empty { margin: 0; }
 html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
@@ -110,8 +110,8 @@ html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
 }
 .hint-dialog[open]::backdrop { background: rgb(0 0 0 / 50%); }
 .hint-content { padding: clamp(24px, 5vw, 52px); }
-.hint-content h2 { margin: 0 48px 24px 0; border-bottom: 1px solid #b69e84; padding-bottom: 16px; color: var(--red); font: bold clamp(30px, 4vw, 46px)/1.15 Georgia, serif; }
-.hint-content p { margin: 0 0 16px; font: 1.18rem/1.5 Georgia, serif; }
+.hint-content h2 { margin: 0 48px 24px 0; border-bottom: 1px solid #b69e84; padding-bottom: 16px; color: var(--red); font: bold clamp(30px, 4vw, 46px)/1.15 "Times New Roman", Times, serif; }
+.hint-content p { margin: 0 0 16px; font: 1.18rem/1.5 "Times New Roman", Times, serif; }
 .hint-content p:last-child { margin-bottom: 0; }
 .hint-content .cipher { padding: 12px; background: #e9ddc7; white-space: pre-wrap; font: bold 1.15rem/1.5 var(--typewriter); }
 .hint-content .hint-note { font-size: 1rem; }
