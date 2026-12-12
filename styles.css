@@ -113,7 +113,7 @@ html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
 .hint-content h2 { margin: 0 48px 24px 0; border-bottom: 1px solid #b69e84; padding-bottom: 16px; color: var(--red); font: bold clamp(30px, 4vw, 46px)/1.15 "Times New Roman", Times, serif; }
 .hint-content p { margin: 0 0 16px; font: 1.18rem/1.5 "Times New Roman", Times, serif; }
 .hint-content p:last-child { margin-bottom: 0; }
-.hint-content .cipher { padding: 12px; background: #e9ddc7; white-space: pre-wrap; font: bold 1.15rem/1.5 var(--typewriter); }
+.hint-content .cipher { display: grid; gap: 8px; padding: 12px; background: #e9ddc7; overflow-wrap: anywhere; font: bold 1.15rem/1.5 var(--typewriter); }
 .hint-content .hint-note { font-size: 1rem; }
 .close-hint { position: absolute; top: 16px; right: 16px; width: 44px; padding: 0; font-size: 23px; }
 @media (max-width: 740px) {
