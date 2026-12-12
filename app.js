@@ -29,7 +29,7 @@
     },
     b: {
       title: 'GỢI Ý B',
-      body: '<p>Để tìm được 2 số còn lại, hãy viết chương trình tính tổng của các số nguyên trong xâu sau:</p><p class="cipher">“ 22 x16  2 15    6 3 .   s  05”</p>',
+      body: '<p>Hãy viết chương trình tính tổng vị trí xuất hiện đầu tiên của các phần tử trong danh sách khi thực hiện duyệt trong mảng.</p><p class="cipher">list = ["thu", "frame", "nhớ", "ngoài kia", "Bão", "kỉ", "một"]<br>s = "Mùa thu Hà Nội, làm tôi nhớ tới một kỉ niệm buồn. Nhớ cái ngày tôi mất em, đó là một buổi chiều mà không còn cánh phượng nào bây trong gió"</p>',
     },
   };
 

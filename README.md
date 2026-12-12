@@ -41,7 +41,7 @@ Mật khẩu không xuất hiện dạng rõ trong mã nguồn chạy của ứn
 ## Nội dung gợi ý và đơn
 
 - Gợi ý A được giữ theo ảnh. “Tờ thông điệp mật mã” không có trong tài liệu đã cung cấp; cần đưa tờ này riêng cho người chơi để họ suy ra hai chữ số đầu. Không tự tạo dữ kiện thay thế.
-- Gợi ý B chỉ cộng những phần tử gồm toàn chữ số, phân cách bằng khoảng trắng. Phần tử có chữ hoặc dấu câu không được tính; số có số 0 ở đầu vẫn tính theo hệ thập phân.
+- Gợi ý B yêu cầu tính tổng vị trí xuất hiện đầu tiên của từng phần tử trong danh sách khi tìm trong xâu; kết quả là 96.
 - Đơn xin nghỉ học ngắn gọn của Phạm Hữu Lộc, học sinh lớp 10, gửi Ban Giám hiệu và giáo viên chủ nhiệm để xin nghỉ 3 ngày đi Đà Lạt cùng gia đình. Nội dung gồm thời gian nghỉ, lý do, lời hứa bổ sung bài vở và tên người làm đơn. Ngày bắt đầu nghỉ và ngày làm đơn là 12/12/2026. Đơn không có ô chỉnh sửa, nút khóa lại, ghi chú cuối trang hay chức năng in hoặc xuất file.
 - Nội dung đơn nằm trong payload mã hóa của `app.js`. Muốn sửa mẫu gốc hoặc đổi mật khẩu cần mã hóa lại payload với cùng cấu trúc `salt`, `iv`, `iterations`, `ciphertext` (ciphertext kèm authentication tag theo Web Crypto).
 
