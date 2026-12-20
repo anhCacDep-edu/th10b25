@@ -86,7 +86,10 @@
     home.hidden = true;
     phase = 'reading';
     history.pushState(null, '', '#TheTruthPage');
-    document.title = truth.querySelector('h1').textContent;
+    const letterTitle = truth.querySelector('h1');
+    document.title = letterTitle.textContent;
+    letterTitle.tabIndex = -1;
+    letterTitle.focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }
 

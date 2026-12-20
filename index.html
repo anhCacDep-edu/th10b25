@@ -13,37 +13,43 @@
   <body>
     <main>
       <section id="home" class="home" aria-labelledby="home-title">
-        <div class="dossier">
-          <div class="case-hero">
-            <div class="case-copy">
-              <span class="ink-stamp" aria-hidden="true">Hồ sơ mật</span>
-              <h1 id="home-title">Hãy mở khóa<br>để tìm ra <em>sự thật</em></h1>
-              <p class="introduction">Để mở khóa được ổ khóa này cần mật khẩu với 4 số. Bấm vào các kí tự A và B để nhận gợi ý tìm mật khẩu</p>
-            </div>
-            <div class="evidence" aria-hidden="true"><img src="assets/evidence.jpg" alt="" width="880" height="1100"></div>
+        <div class="poster">
+          <header class="heading">
+            <h1 id="home-title">
+              <span class="sr-only">Đi tìm sự thật</span>
+              <svg viewBox="0 -40 510 207" aria-hidden="true" focusable="false">
+                <defs>
+                  <path id="title-arc" d="M25 139 Q255 -43 485 139"/>
+                  <path id="subtitle-arc" d="M50 184 Q255 67 460 184"/>
+                </defs>
+                <text class="arc-first"><textPath href="#title-arc" startOffset="50%">ĐI TÌM</textPath></text>
+                <text class="arc-second"><textPath href="#subtitle-arc" startOffset="50%">SỰ THẬT</textPath></text>
+              </svg>
+            </h1>
+          </header>
+
+          <div id="hints" class="hints" role="group" aria-label="Hai manh mối">
+            <button type="button" data-hint="a" aria-haspopup="dialog" aria-label="Đọc manh mối A">
+              <span class="clue-letter">A</span><span>Đọc manh mối</span>
+            </button>
+            <button type="button" data-hint="b" aria-haspopup="dialog" aria-label="Đọc manh mối B">
+              <span class="clue-letter">B</span><span>Đọc manh mối</span>
+            </button>
           </div>
+
           <form id="lock-form" class="lock-form" autocomplete="off" novalidate>
-            <div class="entry-panel">
-              <h2 class="ticket-title"><i class="keyhole" aria-hidden="true"></i> Nhập mật mã</h2>
-              <div id="lock" class="lock">
-                <div class="lock-shackle" aria-hidden="true"></div>
-                <fieldset class="lock-body">
-                  <legend class="sr-only">Nhập mật khẩu gồm 4 chữ số để mở khóa</legend>
-                  <input class="digit" placeholder="–" aria-label="Chữ số thứ nhất" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
-                  <input class="digit" placeholder="–" aria-label="Chữ số thứ hai" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
-                  <input class="digit" placeholder="–" aria-label="Chữ số thứ ba" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
-                  <input class="digit" placeholder="–" aria-label="Chữ số thứ tư" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
-                </fieldset>
-              </div>
+            <h2>Mở khóa hồ sơ</h2>
+            <p id="instructions">Đọc hai manh mối rồi nhập mật mã gồm 4 chữ số.</p>
+            <div id="lock" class="lock">
+              <fieldset aria-describedby="instructions">
+                <legend class="sr-only">Mật mã gồm 4 chữ số</legend>
+                  <input class="digit" placeholder="·" aria-label="Chữ số thứ nhất" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
+                  <input class="digit" placeholder="·" aria-label="Chữ số thứ hai" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
+                  <input class="digit" placeholder="·" aria-label="Chữ số thứ ba" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
+                  <input class="digit" placeholder="·" aria-label="Chữ số thứ tư" inputmode="numeric" type="text" pattern="[0-9]" maxlength="1" required autocomplete="off" spellcheck="false">
+              </fieldset>
             </div>
-            <div id="hints" class="hints">
-              <h2 class="ticket-title">Manh mối</h2>
-              <div class="clue-buttons">
-                <button type="button" data-hint="a" aria-label="Xem gợi ý A" aria-haspopup="dialog"><i aria-hidden="true"></i>Gợi ý A</button>
-                <button type="button" data-hint="b" aria-label="Xem gợi ý B" aria-haspopup="dialog"><i aria-hidden="true"></i>Gợi ý B</button>
-              </div>
-            </div>
-            <button type="submit" class="sr-only">Mở khóa</button>
+            <button type="submit" class="sr-only" tabindex="-1">Mở khóa</button>
             <p id="status" class="status" role="status" aria-live="polite"></p>
           </form>
           <noscript><p class="noscript">Bạn cần bật JavaScript để sử dụng ổ khóa.</p></noscript>
@@ -51,12 +57,8 @@
       </section>
       <section id="truth" class="truth" aria-labelledby="truth-title" hidden></section>
     </main>
-
     <dialog id="hint-dialog" class="hint-dialog" aria-labelledby="hint-title">
-      <div class="hint-content">
-        <h2 id="hint-title"></h2>
-        <div id="hint-description"></div>
-      </div>
+      <div class="hint-content"><h2 id="hint-title"></h2><div id="hint-description"></div></div>
       <button id="close-hint" type="button" class="close-hint" aria-label="Đóng gợi ý"><span aria-hidden="true">×</span></button>
     </dialog>
   </body>
