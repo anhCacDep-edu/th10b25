@@ -66,24 +66,65 @@ button:focus-visible, .digit:focus-visible {
 .hints { position: absolute; inset: 0; pointer-events: none; }
 .hints button {
   position: absolute;
+  z-index: 1;
   top: 54%;
   left: 30%;
   transform: translate(-50%, -50%) rotate(-5deg);
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  min-height: 44px;
-  padding: 5px 14px 5px 8px;
+  display: block;
+  width: clamp(190px, 16vw, 248px);
+  padding: 17px 16px 13px;
   pointer-events: auto;
   background: #f5ead4;
-  border: 1px solid #927f69;
-  box-shadow: 1px 2px 3px #49382e36;
-  font: italic bold 15px Georgia, serif;
+  border: 0;
+  box-shadow: 2px 4px 5px #49382e45;
+  font: bold 17px Georgia, serif;
   white-space: nowrap;
-  transition: translate .18s ease, background-color .18s ease;
+  transition: filter .18s ease, box-shadow .18s ease;
 }
 .hints [data-hint="b"] { left: 69%; transform: translate(-50%, -50%) rotate(4deg); }
-.hints button:hover { translate: 0 -3px; background: #fff5df; }
+.hints button::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  background: linear-gradient(115deg, #d8bb8138, transparent 40%, #9c75421c), linear-gradient(#f3e5cbe8, #ecdbb7ed), url("assets/poster-paper.jpg") center / 320px 160px;
+  clip-path: polygon(0 2%, 8% 0, 18% 2%, 29% 0, 43% 1%, 58% 0, 73% 2%, 87% 0, 100% 1%, 99% 24%, 100% 49%, 99% 73%, 100% 98%, 89% 100%, 76% 98%, 62% 100%, 49% 98%, 33% 100%, 19% 98%, 5% 100%, 0 98%, 1% 71%, 0 48%, 1% 23%);
+}
+.hints button:hover { filter: brightness(1.05); box-shadow: 3px 6px 9px #49382e55; }
+.newspaper-headline { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 8px 0; }
+.newspaper-columns { display: flex; gap: 8px; border-top: 1px solid #78644980; padding-top: 6px; }
+.newspaper-columns span {
+  flex: 1;
+  height: 24px;
+  opacity: .42;
+  background: repeating-linear-gradient(to bottom, #6b5942 0 1px, transparent 1px 4px);
+}
+.newspaper-columns span:nth-child(2) { border-inline: 1px solid #6b594280; padding-inline: 5px; background-clip: content-box; }
+.newspaper-columns span:last-child { clip-path: polygon(0 0, 100% 0, 100% 70%, 63% 70%, 63% 100%, 0 100%); }
+.evidence-threads { position: absolute; inset: 0; pointer-events: none; }
+.evidence-thread { position: absolute; height: 2px; transform-origin: left center; }
+.evidence-thread::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: #a13628;
+  box-shadow: 0 1px 1px #fff0cb70, 0 2px 2px #45251c50;
+  transform-origin: left center;
+  animation: thread-appear .85s cubic-bezier(.22,.61,.36,1) var(--delay) both;
+}
+.thread-pin {
+  position: absolute;
+  left: calc(50% - 4px);
+  top: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #e68b71, #a13628 55%, #74281e);
+  box-shadow: 1px 2px 2px #49291c70;
+}
+.map-pin.north { left: 55%; top: 43%; }
+.map-pin.south { left: 49%; top: 59%; }
+@keyframes thread-appear { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .clue-letter {
   display: grid;
   place-items: center;
@@ -202,11 +243,17 @@ html:has(.hint-dialog[open]), body:has(.hint-dialog[open]) { overflow: hidden; }
   .hints button, .hints [data-hint="b"] {
     position: static;
     transform: rotate(-4deg);
-    gap: 6px;
-    padding: 4px 9px 4px 6px;
+    width: min(42%, 205px);
+    padding: 14px 9px 9px;
     font-size: 14px;
   }
   .hints [data-hint="b"] { transform: rotate(4deg); }
+  .newspaper-headline { gap: 5px; margin: 6px 0; }
+  .newspaper-columns { gap: 5px; }
+  .newspaper-columns span { height: 16px; }
+  .clue-letter { min-width: 24px; height: 24px; font-size: 19px; }
+  .map-pin.north { left: 48%; top: 28%; }
+  .map-pin.south { left: 52%; top: 57%; }
   .lock-form {
     grid-area: 3 / 1;
     position: relative;

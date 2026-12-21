@@ -29,11 +29,23 @@
           </header>
 
           <div id="hints" class="hints" role="group" aria-label="Hai manh mối">
+            <div class="evidence-threads" aria-hidden="true">
+              <span class="evidence-thread" data-from="clue-a" data-to="map-north" style="--delay: .3s"></span>
+              <span class="evidence-thread" data-from="map-north" data-to="clue-b" style="--delay: .85s"></span>
+              <span class="evidence-thread" data-from="clue-a" data-to="map-south" style="--delay: 1.35s"></span>
+              <span class="evidence-thread" data-from="map-south" data-to="clue-b" style="--delay: 1.85s"></span>
+              <span class="thread-pin map-pin north" data-thread-point="map-north"></span>
+              <span class="thread-pin map-pin south" data-thread-point="map-south"></span>
+            </div>
             <button type="button" data-hint="a" aria-haspopup="dialog" aria-label="Đọc manh mối A">
-              <span class="clue-letter">A</span><span>Đọc manh mối</span>
+              <span class="thread-pin" data-thread-point="clue-a" aria-hidden="true"></span>
+              <span class="newspaper-headline"><span class="clue-letter">A</span><span>Đọc manh mối</span></span>
+              <span class="newspaper-columns" aria-hidden="true"><span></span><span></span><span></span></span>
             </button>
             <button type="button" data-hint="b" aria-haspopup="dialog" aria-label="Đọc manh mối B">
-              <span class="clue-letter">B</span><span>Đọc manh mối</span>
+              <span class="thread-pin" data-thread-point="clue-b" aria-hidden="true"></span>
+              <span class="newspaper-headline"><span class="clue-letter">B</span><span>Đọc manh mối</span></span>
+              <span class="newspaper-columns" aria-hidden="true"><span></span><span></span><span></span></span>
             </button>
           </div>
 

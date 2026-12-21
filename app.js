@@ -22,6 +22,36 @@
   let hintTrigger;
   let hintCloseTimer;
 
+  // Anchor real HTML threads to the pins, including in the mobile collage.
+  const threadLayer = hints.querySelector('.evidence-threads');
+  function positionThreads() {
+    if (home.hidden || hints.hidden) return;
+    const origin = threadLayer.getBoundingClientRect();
+    const points = new Map([...hints.querySelectorAll('[data-thread-point]')].map((pin) => {
+      const rect = pin.getBoundingClientRect();
+      return [pin.dataset.threadPoint, {
+        x: rect.left + rect.width / 2 - origin.left,
+        y: rect.top + rect.height / 2 - origin.top,
+      }];
+    }));
+    threadLayer.querySelectorAll('.evidence-thread').forEach((thread) => {
+      const from = points.get(thread.dataset.from);
+      const to = points.get(thread.dataset.to);
+      const dx = to.x - from.x;
+      const dy = to.y - from.y;
+      Object.assign(thread.style, {
+        left: `${from.x}px`,
+        top: `${from.y}px`,
+        width: `${Math.hypot(dx, dy)}px`,
+        transform: `rotate(${Math.atan2(dy, dx)}rad)`,
+      });
+    });
+  }
+  const threadObserver = new ResizeObserver(positionThreads);
+  threadObserver.observe(hints);
+  hints.querySelectorAll('button').forEach((button) => threadObserver.observe(button));
+  document.fonts.ready.then(positionThreads);
+
   const hintContent = {
     a: {
       title: 'GỢI Ý A',
